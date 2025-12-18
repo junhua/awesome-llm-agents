@@ -92,6 +92,7 @@ The detailed thought process of forming this project is documented at this [Medi
 - LangGraph ([GitHub](https://github.com/langchain-ai/langgraph))
 - AutoGen by Microsoft ([GitHub](https://github.com/microsoft/autogen), [Paper](https://arxiv.org/pdf/2308.08155))
 - AgentScope by Alibaba Group([GitHub](https://github.com/modelscope/agentscope), [System Paper](https://arxiv.org/pdf/2402.14034), [Projects paper](https://arxiv.org/pdf/2407.17789))
+- PraisonAI ([GitHub](https://github.com/MervinPraison/PraisonAI), [Docs](https://docs.praison.ai)) - Production-ready Multi-AI Agents framework with self-reflection. Fastest agent instantiation (3.77μs), 100+ LLM support, MCP integration, agentic workflows (route/parallel/loop/repeat), built-in memory, Python & JS SDKs.
 - Translation-agent by Andrew Ng ([GitHub](https://github.com/andrewyng/translation-agent))
   
 ## TODO:
