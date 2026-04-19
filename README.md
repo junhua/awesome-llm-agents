@@ -93,6 +93,8 @@ The detailed thought process of forming this project is documented at this [Medi
 - AutoGen by Microsoft ([GitHub](https://github.com/microsoft/autogen), [Paper](https://arxiv.org/pdf/2308.08155))
 - AgentScope by Alibaba Group([GitHub](https://github.com/modelscope/agentscope), [System Paper](https://arxiv.org/pdf/2402.14034), [Projects paper](https://arxiv.org/pdf/2407.17789))
 - Translation-agent by Andrew Ng ([GitHub](https://github.com/andrewyng/translation-agent))
+- Agent Shadow Brain by theihtisham ([GitHub](https://github.com/theihtisham/agent-shadow-brain)) - Self-evolving AI coding intelligence with TurboQuant memory, genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, and swarm intelligence.
+- Omni Skills Forge by theihtisham ([GitHub](https://github.com/theihtisham/omni-skills-forge)) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, and Windsurf with visual dashboard and one-click install.
   
 ## TODO:
 - Agentic Workflow — Human-Agent Interactions
