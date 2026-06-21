@@ -79,6 +79,7 @@ The detailed thought process of forming this project is documented at this [Medi
 - CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society (KAUST, 2023, [NIPS](https://proceedings.neurips.cc/paper_files/paper/2023/file/a3621ee907def47c1b952ade25c67698-Paper-Conference.pdf))
 - A Survey on Large Language Model based Autonomous Agents (2023, [arXiv](https://arxiv.org/pdf/2308.11432))
 - Mixture-of-Agents Enhances Large Language Model Capabilities (Together AI, Jun 2024, [arXiv](https://arxiv.org/pdf/2406.04692))
+- Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime (NTU, Mar 2026, [Preprints](https://www.preprints.org/manuscript/202603.1756/v2))
 
 ## Agentic Applications — Simulation
 - Generative Agents: Interactive Simulacra of Human Behavior (Stanford/Google, Apr 2023, [arXiv](https://arxiv.org/pdf/2304.03442), [Demo](https://reverie.herokuapp.com/arXiv_Demo/))
