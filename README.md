@@ -93,6 +93,7 @@ The detailed thought process of forming this project is documented at this [Medi
 - AutoGen by Microsoft ([GitHub](https://github.com/microsoft/autogen), [Paper](https://arxiv.org/pdf/2308.08155))
 - AgentScope by Alibaba Group([GitHub](https://github.com/modelscope/agentscope), [System Paper](https://arxiv.org/pdf/2402.14034), [Projects paper](https://arxiv.org/pdf/2407.17789))
 - Translation-agent by Andrew Ng ([GitHub](https://github.com/andrewyng/translation-agent))
+- wechat-mac-rpa ([GitHub](https://github.com/wq19901103wq/wechat-mac-rpa)) - Visual AI agent framework for macOS WeChat automation using multimodal LLM and visual perception. No protocol reverse engineering or database access — uses AI vision to "see" and auto-reply to WeChat messages. Supports multi-agent architecture, memory system, digital twin, and extensible Skills (smart home, 3D printing).
   
 ## TODO:
 - Agentic Workflow — Human-Agent Interactions
