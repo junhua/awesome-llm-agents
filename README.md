@@ -84,6 +84,7 @@ The detailed thought process of forming this project is documented at this [Medi
 - Generative Agents: Interactive Simulacra of Human Behavior (Stanford/Google, Apr 2023, [arXiv](https://arxiv.org/pdf/2304.03442), [Demo](https://reverie.herokuapp.com/arXiv_Demo/))
 - Deciphering digital detectives: Understanding llm behaviors and capabilities in multi-agent mystery games (Umontreal, Dec 2023, [arXiv](https://arxiv.org/pdf/2312.00746))
 - VillagerAgent: A Graph-Based Multi-Agent Framework for Coordinating Complex Task Dependencies in Minecraft (ZJU, Jun 2024, [arXiv](https://arxiv.org/pdf/2406.05720))
+- CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents (Woven by Toyota, Jul 2026, [arXiv](https://arxiv.org/abs/2608.16897))
 
 ## Agentic Applications — Finance
 - Complete list: [Awesome-Finance-AI-Papers](https://github.com/junhua/awesome-finance-ai-papers)
