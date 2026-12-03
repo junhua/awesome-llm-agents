@@ -89,6 +89,7 @@ The detailed thought process of forming this project is documented at this [Medi
 - Complete list: [Awesome-Finance-AI-Papers](https://github.com/junhua/awesome-finance-ai-papers)
 
 ## Multi-agent frameworks
+- tinyagent — readable ReAct loop (~600 LOC TypeScript) + bilingual lessons + zero-key playground ([GitHub](https://github.com/riverlee798/tinyagent), [demo](https://riverlee798.github.io/tinyagent/))
 - LangGraph ([GitHub](https://github.com/langchain-ai/langgraph))
 - AutoGen by Microsoft ([GitHub](https://github.com/microsoft/autogen), [Paper](https://arxiv.org/pdf/2308.08155))
 - AgentScope by Alibaba Group([GitHub](https://github.com/modelscope/agentscope), [System Paper](https://arxiv.org/pdf/2402.14034), [Projects paper](https://arxiv.org/pdf/2407.17789))
